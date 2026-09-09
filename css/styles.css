@@ -1,0 +1,237 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  background-color: #e5e5e5;
+  padding: 40px;
+}
+
+.wrapper {
+  display: flex;
+  flex-direction: row-reverse;
+  background-color: #ffffff;
+  width: 1200px;
+  margin: 0 auto;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Main content */
+.main-content {
+  padding: 60px 80px;
+  background-color: #f8fafc;
+  flex: 1;
+}
+
+.main-content-title {
+  font-style: normal;
+  font-weight: 700;
+  font-size: 22px;
+  line-height: 27px;
+  color: #0f172a;
+  margin: 0 0 16px 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* About me */
+.about-me-container {
+  margin-bottom: 44px;
+}
+
+.my-profession {
+  font-style: normal;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 18px;
+  color: #3b82f6;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin: 0 0 12px 0;
+}
+
+.my-name {
+  font-style: normal;
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 48px;
+  color: #0f172a;
+  margin: 0 0 18px 0;
+}
+
+.my-descr {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 24px;
+  color: #475569;
+}
+
+/* Work Experience */
+.work-experience-container {
+  margin-bottom: 36px;
+}
+
+.work-experience-place {
+  margin-bottom: 26px;
+}
+
+.work-experience-position {
+  font-style: normal;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 22px;
+  color: #0f172a;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.work-experience-company {
+  color: #2563eb;
+  display: inline-flex;
+  align-items: center;
+}
+
+.company-logo {
+  height: 40px;       
+  max-width: 140px;     
+  object-fit: contain;     
+  margin-left: 12px;
+  vertical-align: middle;
+}
+
+.work-period {
+  font-style: normal;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 16px;
+  color: #94a3b8;
+  margin: 6px 0 10px 0;
+}
+
+.work-duties-list {
+  padding: 0 0 0 18px;
+  margin: 0;
+}
+
+.work-duties {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 13.5px;
+  line-height: 22px;
+  color: #475569;
+  margin-bottom: 5px;
+}
+
+/* Education */
+.education-place-container {
+  margin-bottom: 20px;
+}
+
+.scientific-specialty {
+  font-style: normal;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 22px;
+  color: #0f172a;
+  margin-bottom: 6px;
+}
+
+.education-place {
+  font-style: normal;
+  font-weight: 600;
+  color: #2563eb;
+  margin-left: 6px;
+}
+
+.education-period {
+  font-style: normal;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 16px;
+  color: #94a3b8;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 360px;
+  background: #e2e8f0;
+  flex-shrink: 0;
+}
+
+.my-photo {
+  width: 100%;
+  display: block;
+}
+
+.contacts-container,
+.tech-skills-container,
+.soft-skills-container {
+  padding: 30px 36px 0 36px;
+}
+
+.soft-skills-container {
+  padding-bottom: 40px;
+}
+
+.sidebar-title {
+  font-style: normal;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 24px;
+  color: #0f172a;
+  margin-bottom: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Contacts */
+.contacts-item {
+  margin-bottom: 10px;
+}
+
+.contacts-type {
+  font-weight: 700;
+  font-size: 13.5px;
+  line-height: 20px;
+  color: #1e293b;
+}
+
+.contacts-number,
+.contacts-email {
+  font-size: 13.5px;
+  line-height: 20px;
+  color: #1e293b;
+  text-decoration: none;
+}
+
+.contacts-email {
+  color: #1d4ed8;
+}
+
+/* Tech & Soft Skills */
+.tech-skills-list,
+.soft-skills-list {
+  padding: 0 0 0 18px;
+  margin: 0;
+}
+
+.tech-skills-item,
+.soft-skills-item {
+  color: #2563eb;
+  margin-bottom: 6px;
+}
+
+.tech-skills-text,
+.soft-skills-text {
+  font-style: normal;
+  font-weight: 500;
+  font-size: 13.5px;
+  line-height: 20px;
+  color: #1e293b;
+}
