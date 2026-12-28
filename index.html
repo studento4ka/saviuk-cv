@@ -7,214 +7,287 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="./css/styles.css" />
-    <title>Георгій Савюк — Resume</title>
+    <title>Георгій Савюк — Automation & IT Systems Developer</title>
   </head>
   <body>
-    <!-- Wrapper -->
+
     <div class="wrapper">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="photo-wrap">
+          <img
+            src="./img/handsome_guy.jpg"
+            alt="Фото Георгія Савюка"
+            class="my-photo"
+          />
+          <div class="status-badge">
+            <span class="status-dot"></span> Open to Freelance & Part-time
+          </div>
+        </div>
+
+        <!-- Контакти -->
+        <div class="sidebar-block">
+          <h3 class="sidebar-title">Контакти</h3>
+          <div class="contact-list">
+            <a href="tel:+380730919028" class="contact-link">
+              <span class="contact-label">Тел</span>
+              <span>+38 073 091 90 28</span>
+            </a>
+            <a href="mailto:yurasavyuk737@gmail.com" class="contact-link">
+              <span class="contact-label">Email</span>
+              <span>yurasavyuk737@gmail.com</span>
+            </a>
+            <div class="contact-link static">
+              <span class="contact-label">Локація</span>
+              <span>Луцьк, Україна (Remote)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Технічні навички -->
+        <div class="sidebar-block">
+          <h3 class="sidebar-title">Стек та інструменти</h3>
+          <div class="skills-group">
+            <p class="skills-subtitle">Автоматизація & Інтеграції</p>
+            <div class="tags-wrap">
+              <span class="skill-tag">n8n</span>
+              <span class="skill-tag">REST API</span>
+              <span class="skill-tag">Webhooks</span>
+              <span class="skill-tag">Drools</span>
+              <span class="skill-tag">DMS</span>
+            </div>
+          </div>
+          <div class="skills-group">
+            <p class="skills-subtitle">Дані & Аналітика</p>
+            <div class="tags-wrap">
+              <span class="skill-tag">PostgreSQL</span>
+              <span class="skill-tag">MS SQL</span>
+              <span class="skill-tag">Qlik Sense</span>
+              <span class="skill-tag">BI Reporting</span>
+              <span class="skill-tag">CRM</span>
+            </div>
+          </div>
+          <div class="skills-group">
+            <p class="skills-subtitle">Розробка & DevOps</p>
+            <div class="tags-wrap">
+              <span class="skill-tag">JavaScript (ES6+)</span>
+              <span class="skill-tag">React / Vite</span>
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">aiogram / Playwright</span>
+              <span class="skill-tag">Supabase</span>
+              <span class="skill-tag">Docker</span>
+              <span class="skill-tag">Git</span>
+              <span class="skill-tag">HTML5 / CSS3</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Особисті якості -->
+        <div class="sidebar-block">
+          <h3 class="sidebar-title">Сильні сторони</h3>
+          <ul class="soft-skills-list">
+            <li>Системне й аналітичне мислення</li>
+            <li>Переклад бізнес-вимог у надійний код</li>
+            <li>Швидка адаптивність до нових технологій</li>
+            <li>Вирішення комплексних інтеграційних задач</li>
+            <li>Увага до деталей, SLA та регламентів</li>
+          </ul>
+        </div>
+      </aside>
+
       <!-- Main content -->
       <main class="main-content">
-        <!-- About me -->
-        <section class="about-me-container">
-          <h2 class="my-profession">IT Systems Developer & Automation Specialist</h2>
+        <!-- Hero / About me -->
+        <section class="hero">
+          <p class="my-profession">IT Systems Developer &amp; Automation Specialist</p>
           <h1 class="my-name">Георгій Савюк</h1>
           <p class="my-descr">
-            Кваліфікований ІТ-спеціаліст із практичним досвідом розробки систем автоматизації, налаштування систем документообігу (DMS), системної інтеграції та бізнес-аналізу даних (Elementum Energy, UGB Ukrgasbank, Nestlé). Спеціалізуюся на проєктуванні складних бізнес-правил (Drools), веб-автоматизації на JavaScript, побудові інтеграційних сценаріїв (n8n, Webhooks, REST API) та формуванні комплексної аналітичної звітності на основі SQL і BI (Qlik Sense). Вмію переводити складні операційні вимоги бізнесу у надійні, масштабовані технічні рішення.
+            Спеціалізуюся на автоматизації бізнес-процесів (<strong>n8n, REST API, Webhooks</strong>), розробці корпоративних систем документообігу (DMS) та бізнес-правил (<strong>Drools</strong>), а також аналітиці даних (<strong>SQL, Qlik Sense</strong>). Створюю практичні рішення: від корпоративних інтеграцій і BI-дашбордів до Telegram-ботів та Mini Apps під ключ.
           </p>
+          <div class="highlights-row">
+            <div class="highlight-card">
+              <span class="highlight-value">n8n + API</span>
+              <span class="highlight-label">Workflow-автоматизація</span>
+            </div>
+            <div class="highlight-card">
+              <span class="highlight-value">SQL &amp; BI</span>
+              <span class="highlight-label">Qlik Sense / Звітність</span>
+            </div>
+            <div class="highlight-card">
+              <span class="highlight-value">Bots &amp; Apps</span>
+              <span class="highlight-label">Telegram Mini Apps / Scraping</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Featured Projects / Real Cases -->
+        <section class="section-block">
+          <h3 class="section-title">Обрані проєкти та кейси</h3>
+          <div class="projects-grid">
+            <article class="project-card">
+              <div class="project-header">
+                <h4 class="project-name">Автоматизація KYC та DMS-маршрутизації</h4>
+                <span class="project-badge">Elementum Energy</span>
+              </div>
+              <p class="project-desc">
+                Побудова сценаріїв у n8n із REST API та Webhooks для автоматичної перевірки контрагентів (KYC) і синхронізації з корпоративною базою знань. Проєктування бізнес-правил Drools для багаторівневого погодження закупівель (MSR).
+              </p>
+              <div class="project-tech">
+                <span>n8n</span><span>Drools</span><span>REST API</span><span>Webhooks</span><span>JS</span>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-header">
+                <h4 class="project-name">BI-аналітика кредитного портфеля</h4>
+                <span class="project-badge">UGB Ukrgasbank</span>
+              </div>
+              <p class="project-desc">
+                Оптимізація складних SQL-запитів (Join, віконні функції, підзапити) на великих реляційних базах. Побудова моделей даних та інтерактивних дашбордів у Qlik Sense для моніторингу проблемної заборгованості в реальному часі.
+              </p>
+              <div class="project-tech">
+                <span>SQL</span><span>Qlik Sense</span><span>CRM</span><span>BI</span>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-header">
+                <h4 class="project-name">EE Wash Room (Telegram Mini App)</h4>
+                <span class="project-badge">Внутрішній продукт</span>
+              </div>
+              <p class="project-desc">
+                Корпоративний Telegram Mini App для співробітників Elementum Energy: онлайн-бронювання пральних машин, облік фізичного ключа від кімнати та миттєві сповіщення через серверну логіку Supabase.
+              </p>
+              <div class="project-tech">
+                <span>Telegram Mini App</span><span>Supabase</span><span>Edge Functions</span><span>JS</span>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-header">
+                <h4 class="project-name">orenda1_lutsk_bot — Парсер нерухомості</h4>
+                <span class="project-badge">Pet-проєкт</span>
+              </div>
+              <p class="project-desc">
+                Асинхронний Telegram-бот для моніторингу актуальних оголошень оренди квартир у Луцьку з OLX та LUN. Реалізовано фільтрацію, автоматичний скрапінг динамічних сторінок і швидку доставку нових пропозицій.
+              </p>
+              <div class="project-tech">
+                <span>Python</span><span>aiogram</span><span>Playwright</span>
+              </div>
+            </article>
+
+            <article class="project-card project-card-wide">
+              <div class="project-header">
+                <h4 class="project-name">SCHOOL.AI — Освітня веб-платформа</h4>
+                <span class="project-badge">Дипломний проєкт</span>
+              </div>
+              <p class="project-desc">
+                Повноцінна платформа з інтеграцією фронтенду, бази даних та автоматизованих сценаріїв сповіщень через Telegram API. Архітектура розроблена з акцентом на масштабованість і швидке розгортання.
+              </p>
+              <div class="project-tech">
+                <span>React</span><span>Supabase</span><span>n8n</span><span>Telegram API</span>
+              </div>
+            </article>
+          </div>
         </section>
 
         <!-- Work Experience -->
-        <section class="work-experience-container">
-          <h3 class="main-content-title">Досвід роботи</h3>
-
-          <!-- Company 0: Elementum Energy -->
-          <div class="work-experience-place">
-            <h4 class="work-experience-position">
-              IT Systems & Automation Developer
-              <span class="work-experience-company">— Elementum Energy
+        <section class="section-block">
+          <h3 class="section-title">Досвід роботи</h3>
+          <div class="timeline">
+            <!-- Elementum Energy -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="job-header">
+                <div>
+                  <h4 class="job-position">IT Systems &amp; Automation Developer</h4>
+                  <p class="job-company">Elementum Energy</p>
+                </div>
                 <img src="./img/elementum-logo.png" alt="Elementum Energy Logo" class="company-logo" />
-              </span>
-            </h4>
-            <p class="work-period">Липень 2026 — дотепер | Україна</p>
-            <ul class="work-duties-list">
-              <li class="work-duties">
-                Розробка, оптимізація та архітектурний супровід процесів корпоративної системи електронного документообігу (DMS).
-              </li>
-              <li class="work-duties">
-                Проєктування та підтримка складних бізнес-правил (Drools) для динамічної валідації та багаторівневої маршрутизації документів закупівельного процесу (MSR) з урахуванням фінансових лімітів та матриць погодження.
-              </li>
-              <li class="work-duties">
-                Розробка та налаштування сценаріїв автоматизації в n8n з використанням REST API та Webhooks (автоматизація перевірок контрагентів KYC, синхронізація даних із корпоративною базою знань).
-              </li>
-              <li class="work-duties">
-                Реалізація клієнтської логіки веб-форм на JavaScript: кастомні калькуляції, динамічна зміна обов'язковості полів, валідація даних користувача перед відправкою.
-              </li>
-              <li class="work-duties">
-                Діагностика системних логів, аналіз помилок виконання бізнес-процесів і забезпечення безперебійної інтеграції між внутрішніми сервісами.
-              </li>
-            </ul>
-          </div>
+              </div>
+              <p class="job-period">Липень 2026 — дотепер · Україна</p>
+              <ul class="job-duties">
+                <li>Архітектурний супровід та оптимізація процесів корпоративної DMS-системи.</li>
+                <li>Проєктування бізнес-правил <strong>Drools</strong> для динамічної валідації та маршрутизації документів закупівельного процесу (MSR) з урахуванням фінансових лімітів.</li>
+                <li>Розробка інтеграцій у <strong>n8n</strong> (REST API, Webhooks): автоматизація перевірок контрагентів KYC, синхронізація з базою знань.</li>
+                <li>Реалізація клієнтської логіки веб-форм на <strong>JavaScript</strong>: калькуляції, динамічна обов'язковість полів, валідація.</li>
+                <li>Діагностика системних логів та підтримка безперебійної роботи внутрішніх сервісів.</li>
+              </ul>
+            </div>
 
-          <!-- Company 1: UGB Ukrgasbank -->
-          <div class="work-experience-place">
-            <h4 class="work-experience-position">
-              Фахівець аналізу та автоматизації
-              <span class="work-experience-company">— UGB Ukrgasbank
+            <!-- UGB Ukrgasbank -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="job-header">
+                <div>
+                  <h4 class="job-position">Фахівець аналізу та автоматизації</h4>
+                  <p class="job-company">UGB Ukrgasbank</p>
+                </div>
                 <img src="./img/bank-logo.png" alt="UGB Logo" class="company-logo" />
-              </span>
-            </h4>
-            <p class="work-period">Вересень 2025 — Липень 2026 | Україна</p>
-            <ul class="work-duties-list">
-              <li class="work-duties">
-                Забезпечував регулярне формування та аналіз звітності щодо стану та зміни якості портфелю кредитної заборгованості (простроченої, проблемної) та надавав необхідну інформацію підрозділам, що працюють із проблемними активами.
-              </li>
-              <li class="work-duties">
-                Складав консолідовані звіти про результати роботи Департаменту, включаючи показники погашення заборгованості, ефективності стягнення/продажу заставного майна та списання безнадійних боргів.
-              </li>
-              <li class="work-duties">
-                Здійснював супровід та адміністрування спеціалізованої CRM програми для фіксації дій стягнення заборгованості з проблемних клієнтів.
-              </li>
-              <li class="work-duties">
-                Розробляв та пропонував ініціативи для оптимізації інформаційних систем та звітності з урахуванням законодавчих змін та поточних потреб Департаменту.
-              </li>
-              <li class="work-duties">
-                Складав та оптимізував складні SQL-запити (Join, віконні функції, підзапити) для оперативної вибірки з великих реляційних баз даних та повної автоматизації управлінської звітності.
-              </li>
-              <li class="work-duties">
-                Проєктував та впроваджував інтерактивні BI-дашборди в Qlik Sense з побудовою моделей даних, що дозволило топменеджменту оперативно моніторити показники портфеля в реальному часі.
-              </li>
-            </ul>
-          </div>
+              </div>
+              <p class="job-period">Вересень 2025 — Липень 2026 · Україна</p>
+              <ul class="job-duties">
+                <li>Формування й аналіз звітності щодо якості кредитного портфеля (простроченої та проблемної заборгованості) для підрозділів роботи з проблемними активами.</li>
+                <li>Підготовка консолідованих звітів Департаменту: показники погашення, стягнення/продажу заставного майна та списання боргів.</li>
+                <li>Написання й оптимізація складних <strong>SQL-запитів</strong> (Join, віконні функції, підзапити) для автоматизації управлінської звітності.</li>
+                <li>Створення інтерактивних BI-дашбордів у <strong>Qlik Sense</strong> та супровід спеціалізованої CRM-системи.</li>
+              </ul>
+            </div>
 
-          <!-- Company 2: Nestlé Ukraine -->
-          <div class="work-experience-place">
-            <h4 class="work-experience-position">
-              Аналітик комп'ютерних систем
-              <span class="work-experience-company">— Nestlé Ukraine
+            <!-- Nestlé Ukraine -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="job-header">
+                <div>
+                  <h4 class="job-position">Аналітик комп'ютерних систем</h4>
+                  <p class="job-company">Nestlé Ukraine</p>
+                </div>
                 <img src="./img/nestle-logo.png" alt="Nestlé Logo" class="company-logo" />
-              </span>
-            </h4>
-            <p class="work-period">Лютий 2025 — Вересень 2025 | Україна</p>
-            <ul class="work-duties-list">
-              <li class="work-duties">
-                Забезпечення ефективної підтримки користувачів і стабільної роботи корпоративних ІТ-систем із суворим дотриманням міжнародних стандартів та показників SLA.
-              </li>
-              <li class="work-duties">
-                Налаштування, встановлення та введення в експлуатацію нової комп’ютерної техніки, периферійного та мережевого обладнання.
-              </li>
-              <li class="work-duties">
-                Встановлення, конфігурація та підтримка корпоративного ПЗ, адміністрування прав доступу користувачів в Active Directory.
-              </li>
-              <li class="work-duties">
-                Надання технічних консультацій співробітникам і вирішення інцидентів з системним ПЗ.
-              </li>
-              <li class="work-duties">
-                Обробка тікетів у системі обліку (Service Desk), пріоритизація завдань та моніторинг інцидентів для запобігання системним збоям.
-              </li>
-              <li class="work-duties">
-                Участь у локальних та корпоративних ІТ-проєктах з модернізації інфраструктури робочих місць.
-              </li>
-            </ul>
-          </div>
+              </div>
+              <p class="job-period">Лютий 2025 — Вересень 2025 · Україна</p>
+              <ul class="job-duties">
+                <li>Підтримка корпоративних ІТ-систем і користувачів із суворим дотриманням міжнародних стандартів та SLA.</li>
+                <li>Адміністрування прав доступу в Active Directory, конфігурація корпоративного ПЗ, введення в експлуатацію техніки.</li>
+                <li>Обробка та пріоритизація тікетів у Service Desk, участь у проєктах модернізації інфраструктури робочих місць.</li>
+              </ul>
+            </div>
 
-          <!-- Company 3: LaNet team -->
-          <div class="work-experience-place">
-            <h4 class="work-experience-position">
-              Майстер з підключення інтернету
-              <span class="work-experience-company">— LaNet team
+            <!-- LaNet team -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="job-header">
+                <div>
+                  <h4 class="job-position">Майстер з підключення інтернету</h4>
+                  <p class="job-company">LaNet team</p>
+                </div>
                 <img src="./img/lanet-logo.png" alt="LaNet Logo" class="company-logo" />
-              </span>
-            </h4>
-            <p class="work-period">Червень 2024 — Вересень 2024 | Україна</p>
-            <ul class="work-duties-list">
-              <li class="work-duties">
-                Забезпечував якісне встановлення та налаштування телекомунікаційного обладнання для надійного підключення абонентів до мережі Інтернет.
-              </li>
-              <li class="work-duties">
-                Діагностував та усував несправності на фізичному та мережевому рівнях (кабельні лінії, DHCP, DNS, маршрутизація).
-              </li>
-              <li class="work-duties">
-                Консультував клієнтів щодо оптимізації внутрішньої мережі, вибору та конфігурації бездротових точок доступу.
-              </li>
-              <li class="work-duties">
-                Працював з мережевим обладнанням (роутери, свічі, медіаконвертери), виконував монтаж витої пари та кросування комутаційних панелей.
-              </li>
-              <li class="work-duties">
-                Розвинув навички швидкого траблшутингу та комунікації для підвищення задоволеності абонентів сервісом компанії.
-              </li>
-            </ul>
+              </div>
+              <p class="job-period">Червень 2024 — Вересень 2024 · Україна</p>
+              <ul class="job-duties">
+                <li>Встановлення та налаштування мережевого обладнання (роутери, свічі, медіаконвертери), монтаж витої пари та кросування панелей.</li>
+                <li>Діагностика й усунення несправностей на фізичному та мережевому рівнях (DHCP, DNS, маршрутизація), консультування абонентів.</li>
+              </ul>
+            </div>
           </div>
         </section>
 
         <!-- Education -->
-        <section class="education-place-container">
-          <h3 class="main-content-title">Освіта</h3>
-          <div>
-            <h4 class="scientific-specialty">
-              Комп'ютерні науки —
-              <span class="education-place">Київський авіаційний інститут</span>
-              <img src="./img/kai-logo.png" alt="KAI Logo" class="company-logo" />
-            </h4>
-            <p class="education-period">Вересень 2022 — Червень 2026 | Україна</p>
+        <section class="section-block no-border">
+          <h3 class="section-title">Освіта</h3>
+          <div class="edu-card">
+            <div>
+              <h4 class="job-position">Комп'ютерні науки (Бакалавр)</h4>
+              <p class="job-company">Київський авіаційний інститут (КАІ)</p>
+              <p class="job-period">Вересень 2022 — Червень 2026 · Україна</p>
+            </div>
+            <img src="./img/kai-logo.png" alt="KAI Logo" class="company-logo" />
           </div>
         </section>
       </main>
-
-      <!-- Sidebar -->
-      <aside class="sidebar">
-        <img
-          src="./img/handsome_guy.jpg"
-          alt="Фото Георгія Савюка"
-          class="my-photo"
-        />
-
-        <!-- Контакти -->
-        <div class="contacts-container">
-          <h3 class="sidebar-title">Контакти</h3>
-          <p class="contacts-item">
-            <span class="contacts-type">Тел: </span>
-            <a href="tel:+380730919028" class="contacts-number">+38 073 091 90 28</a>
-          </p>
-          <p class="contacts-item">
-            <span class="contacts-type">Email: </span>
-            <a href="mailto:yurasavyuk737@gmail.com" class="contacts-email">yurasavyuk737@gmail.com</a>
-          </p>
-        </div>
-
-        <!-- Технічні навички -->
-        <div class="tech-skills-container">
-          <h3 class="sidebar-title">Технічні навички</h3>
-          <ul class="tech-skills-list">
-            <li class="tech-skills-item"><span class="tech-skills-text">JavaScript (ES6+)</span></li>
-            <li class="tech-skills-item"><span class="tech-skills-text">SQL (PostgreSQL, MS SQL)</span></li>
-            <li class="tech-skills-item"><span class="tech-skills-text">n8n / Workflow Automation</span></li>
-            <li class="tech-skills-item"><span class="tech-skills-text">Drools (Business Rules)</span></li>
-            <li class="tech-skills-item"><span class="tech-skills-text">REST API / Webhooks</span></li>
-            <li class="tech-skills-item"><span class="tech-skills-text">Qlik Sense / BI Reporting</span></li>
-            <li class="tech-skills-item"><span class="tech-skills-text">Python (Scripting & Data)</span></li>
-            <li class="tech-skills-item"><span class="tech-skills-text">Docker (Basics)</span></li>
-            <li class="tech-skills-item"><span class="tech-skills-text">Git / Version Control</span></li>
-            <li class="tech-skills-item"><span class="tech-skills-text">HTML5 / CSS3</span></li>
-          </ul>
-        </div>
-
-        <!-- Гнучкі навички -->
-        <div class="soft-skills-container">
-          <h3 class="sidebar-title">Особисті якості</h3>
-          <ul class="soft-skills-list">
-            <li class="soft-skills-item"><span class="soft-skills-text">Системне й аналітичне мислення</span></li>
-            <li class="soft-skills-item"><span class="soft-skills-text">Вирішення комплексних проблем</span></li>
-            <li class="soft-skills-item"><span class="soft-skills-text">Орієнтація на результат і якість</span></li>
-            <li class="soft-skills-item"><span class="soft-skills-text">Вміння працювати в команді</span></li>
-            <li class="soft-skills-item"><span class="soft-skills-text">Швидка адаптивність до нових інструментів</span></li>
-            <li class="soft-skills-item"><span class="soft-skills-text">Увага до деталей і регламентів</span></li>
-          </ul>
-        </div>
-      </aside>
     </div>
   </body>
 </html>
